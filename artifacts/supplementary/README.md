@@ -15,16 +15,19 @@ This directory contains supplementary files for the ContextGate-Bench submission
 
 ## Supplementary Note/File Map
 
-Use these manuscript labels instead of repository-style file paths:
+Use the manuscript labels below when cross-checking supplementary material.
+Narrative notes and parameter cards are submitted separately with the blinded
+manuscript package. This anonymous validation archive contains the quantitative
+workbooks and derived evidence tables needed to audit the reported claims.
 
-| Manuscript label | Repository source |
+| Manuscript label | Availability in this anonymous archive |
 |---|---|
-| Supplementary Note 1: External Review Gap Analysis | `artifacts/reviewer_hardening/cp_q8_6_gap_ledger.md` |
-| Supplementary File 1: Methodological Parameter Cards | `artifacts/reviewer_hardening/method_cards/` |
-| Supplementary Note 2: Formal ContextGate Route Contract | `artifacts/reviewer_hardening/contextgate_decision_contract.md` |
-| Supplementary Note 3: Threshold Calibration and Detectability Audit | `artifacts/reviewer_hardening/threshold_calibration_detectability_audit.md` |
-| Supplementary Note 4: Leakage, Downgrade, and Residualization Audit | `artifacts/reviewer_hardening/leakage_downgrade_residualization_audit.md` |
-| Supplementary Note 5: SOTA Method Feasibility Ledger | `artifacts/reviewer_hardening/sota_feasibility_ledger.md` and `.csv` |
-| Supplementary Note 6: Literature Concordance and Claim Boundary Audit | `artifacts/reviewer_hardening/paper_wizard_literature_concordance_audit.md` and `.csv` |
-| Supplementary Note 7: Rerun Decision Log | `artifacts/reviewer_hardening/modal_rerun_decision_log.md` and `.csv`; `artifacts/reviewer_hardening/cp_q8_7_modal_rerun_decision_log.md` and `.csv` |
+| Supplementary Note 1: External Review Gap Analysis | Submitted separately with the blinded manuscript package |
+| Supplementary File 1: Methodological Parameter Cards | Submitted separately with the blinded manuscript package |
+| Supplementary Note 2: Formal ContextGate Route Contract | Submitted separately with the blinded manuscript package |
+| Supplementary Note 3: Threshold Calibration and Detectability Audit | Submitted separately with the blinded manuscript package |
+| Supplementary Note 4: Leakage, Downgrade, and Residualization Audit | Submitted separately with the blinded manuscript package |
+| Supplementary Note 5: State-of-the-Art Method Feasibility Ledger | Submitted separately with the blinded manuscript package |
+| Supplementary Note 6: Literature Concordance and Claim Boundary Audit | Submitted separately with the blinded manuscript package |
+| Supplementary Note 7: Re-evaluation Decision Log | Submitted separately with the blinded manuscript package |
 | Supplementary File 2: Supplementary Tables S1-S39 | `artifacts/supplementary/Supplementary_Tables_S1_to_S39.xlsx` |

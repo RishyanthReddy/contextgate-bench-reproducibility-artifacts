@@ -3679,10 +3679,10 @@ def build_utility_matrix_construction() -> pd.DataFrame:
         ),
         (
             "CP-Q8.x",
-            "Review-hardening layer",
+            "Supplementary review evidence",
             "Reviewer-facing audit tables, prose patches, and rerun decisions",
-            "Manuscript hardening; does not change registered route logic unless a stop rule fires.",
-            "manuscript/reviewer_hardening/",
+            "Anonymous supplementary review evidence; does not change registered route logic unless a stop rule fires.",
+            "anonymous supplementary review evidence",
         ),
         (
             "CP-R1",
@@ -4476,7 +4476,7 @@ def build_method_scope_fairness_audit() -> pd.DataFrame:
     ledger_path = (
         PROJECT_ROOT
         / "manuscript"
-        / "reviewer_hardening"
+        / "anonymous_review_sources"
         / "sota_feasibility_ledger.csv"
     )
     future = pd.read_csv(ledger_path)
@@ -4508,7 +4508,7 @@ def build_method_scope_fairness_audit() -> pd.DataFrame:
                 "Tuning/access note": _friendly(row["release_decision"]),
                 "Scope boundary": str(row["primary_blocker"]),
                 "Source artifact or code": (
-                    "manuscript/reviewer_hardening/sota_feasibility_ledger.csv"
+                    "anonymous supplementary feasibility ledger"
                 ),
             }
         )
@@ -4530,10 +4530,7 @@ def build_method_scope_fairness_audit() -> pd.DataFrame:
                 "Route/proxy rule": "No CP-Q2 route row; future adapter must emit CP-Q prediction tables.",
                 "Tuning/access note": _friendly(row["release_decision"]),
                 "Scope boundary": row["primary_blocker"],
-                "Source artifact or code": (
-                    "manuscript/reviewer_hardening/"
-                    "cp_q8_8_full_paper_wizard_issue_ledger.md"
-                ),
+                "Source artifact or code": "anonymous supplementary method-scope audit",
             }
         )
 
@@ -5361,7 +5358,7 @@ def build_method_scope_lr_coverage() -> pd.DataFrame:
                 ),
                 "Source artifact": (
                     "manuscript/tables/supp_table_s29_method_scope_fairness_audit.csv; "
-                    "manuscript/reviewer_hardening/sota_feasibility_ledger.csv"
+                    "anonymous supplementary feasibility ledger"
                 ),
             },
             {
