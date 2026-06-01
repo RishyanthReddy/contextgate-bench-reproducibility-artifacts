@@ -1,0 +1,260 @@
+{
+  "generator": "scripts/build_contextgate_manuscript_tables.py",
+  "target_journal": "Computational Biology and Chemistry",
+  "source_report_root": "artifacts/results_reports",
+  "output_dir": "artifacts/manuscript_tables",
+  "tables": {
+    "main_table_1_dataset_eligibility": {
+      "csv": "artifacts/manuscript_tables/main_table_1_dataset_eligibility.csv",
+      "rows": "12"
+    },
+    "main_table_2_benchmark_matrix": {
+      "csv": "artifacts/manuscript_tables/main_table_2_benchmark_matrix.csv",
+      "rows": "3"
+    },
+    "main_table_3_claim_to_evidence_audit": {
+      "csv": "artifacts/manuscript_tables/main_table_3_claim_to_evidence_audit.csv",
+      "rows": "6"
+    },
+    "supp_table_s1_scale_contract": {
+      "csv": "artifacts/manuscript_tables/supp_table_s1_scale_contract.csv",
+      "rows": "17"
+    },
+    "supp_table_s2_method_metrics": {
+      "csv": "artifacts/manuscript_tables/supp_table_s2_method_metrics.csv",
+      "rows": "10"
+    },
+    "supp_table_s3_positive_null_summary": {
+      "csv": "artifacts/manuscript_tables/supp_table_s3_positive_null_summary.csv",
+      "rows": "10"
+    },
+    "supp_table_s4_failure_summary": {
+      "csv": "artifacts/manuscript_tables/supp_table_s4_failure_summary.csv",
+      "rows": "7"
+    },
+    "supp_table_s5_contextgate_routes": {
+      "csv": "artifacts/manuscript_tables/supp_table_s5_contextgate_routes.csv",
+      "rows": "3"
+    },
+    "supp_table_s6_contextgate_no_harm": {
+      "csv": "artifacts/manuscript_tables/supp_table_s6_contextgate_no_harm.csv",
+      "rows": "6"
+    },
+    "supp_table_s7_stress_summary": {
+      "csv": "artifacts/manuscript_tables/supp_table_s7_stress_summary.csv",
+      "rows": "8"
+    },
+    "supp_table_s8_table_text_only_evidence": {
+      "csv": "artifacts/manuscript_tables/supp_table_s8_table_text_only_evidence.csv",
+      "rows": "7"
+    },
+    "supp_table_s9_figure_inventory": {
+      "csv": "artifacts/manuscript_tables/supp_table_s9_figure_inventory.csv",
+      "rows": "10"
+    },
+    "supp_table_s10_cp_q2_dataset_task_utility": {
+      "csv": "artifacts/manuscript_tables/supp_table_s10_cp_q2_dataset_task_utility.csv",
+      "rows": "60"
+    },
+    "supp_table_s11_q6_dataset_task_method_metrics": {
+      "csv": "artifacts/manuscript_tables/supp_table_s11_q6_dataset_task_method_metrics.csv",
+      "rows": "245"
+    },
+    "supp_table_s12_q6_method_task_safety": {
+      "csv": "artifacts/manuscript_tables/supp_table_s12_q6_method_task_safety.csv",
+      "rows": "42"
+    },
+    "supp_table_s13_contextgate_routes_by_dataset_task": {
+      "csv": "artifacts/manuscript_tables/supp_table_s13_contextgate_routes_by_dataset_task.csv",
+      "rows": "13"
+    },
+    "supp_table_s14_q6_skip_infeasibility": {
+      "csv": "artifacts/manuscript_tables/supp_table_s14_q6_skip_infeasibility.csv",
+      "rows": "29"
+    },
+    "supp_table_s15_claim_downgrade_distribution": {
+      "csv": "artifacts/manuscript_tables/supp_table_s15_claim_downgrade_distribution.csv",
+      "rows": "7"
+    },
+    "supp_table_s16_positive_null_signal_strength": {
+      "csv": "artifacts/manuscript_tables/supp_table_s16_positive_null_signal_strength.csv",
+      "rows": "120"
+    },
+    "supp_table_s17_q6_regret_distribution": {
+      "csv": "artifacts/manuscript_tables/supp_table_s17_q6_regret_distribution.csv",
+      "rows": "17"
+    },
+    "supp_table_s18_threshold_calibration_summary": {
+      "csv": "artifacts/manuscript_tables/supp_table_s18_threshold_calibration_summary.csv",
+      "rows": "6"
+    },
+    "supp_table_s19_detectability_min_effect": {
+      "csv": "artifacts/manuscript_tables/supp_table_s19_detectability_min_effect.csv",
+      "rows": "10"
+    },
+    "supp_table_s20_real_vs_detectability_audit": {
+      "csv": "artifacts/manuscript_tables/supp_table_s20_real_vs_detectability_audit.csv",
+      "rows": "8"
+    },
+    "supp_table_s21_leakage_confounding_examples": {
+      "csv": "artifacts/manuscript_tables/supp_table_s21_leakage_confounding_examples.csv",
+      "rows": "5"
+    },
+    "supp_table_s22_downgrade_examples": {
+      "csv": "artifacts/manuscript_tables/supp_table_s22_downgrade_examples.csv",
+      "rows": "9"
+    },
+    "supp_table_s23_residualization_audit": {
+      "csv": "artifacts/manuscript_tables/supp_table_s23_residualization_audit.csv",
+      "rows": "5"
+    },
+    "supp_table_s24_stratified_false_context": {
+      "csv": "artifacts/manuscript_tables/supp_table_s24_stratified_false_context.csv",
+      "rows": "80"
+    },
+    "supp_table_s25_gate_failure_decomposition": {
+      "csv": "artifacts/manuscript_tables/supp_table_s25_gate_failure_decomposition.csv",
+      "rows": "63"
+    },
+    "supp_table_s25_gate_failure_summary": {
+      "csv": "artifacts/manuscript_tables/supp_table_s25_gate_failure_summary.csv",
+      "rows": "6"
+    },
+    "supp_table_s26_threshold_operating_points": {
+      "csv": "artifacts/manuscript_tables/supp_table_s26_threshold_operating_points.csv",
+      "rows": "3"
+    },
+    "supp_table_s26_threshold_axis_sensitivity": {
+      "csv": "artifacts/manuscript_tables/supp_table_s26_threshold_axis_sensitivity.csv",
+      "rows": "6"
+    },
+    "supp_table_s27_metric_definition_audit": {
+      "csv": "artifacts/manuscript_tables/supp_table_s27_metric_definition_audit.csv",
+      "rows": "10"
+    },
+    "supp_table_s28_dataset_scope_split_audit": {
+      "csv": "artifacts/manuscript_tables/supp_table_s28_dataset_scope_split_audit.csv",
+      "rows": "12"
+    },
+    "supp_table_s29_method_scope_fairness_audit": {
+      "csv": "artifacts/manuscript_tables/supp_table_s29_method_scope_fairness_audit.csv",
+      "rows": "22"
+    },
+    "supp_table_s30a_route_aggregation_trace": {
+      "csv": "artifacts/manuscript_tables/supp_table_s30a_route_aggregation_trace.csv",
+      "rows": "4"
+    },
+    "supp_table_s30b_dataset_task_performance_disaggregation": {
+      "csv": "artifacts/manuscript_tables/supp_table_s30b_dataset_task_performance_disaggregation.csv",
+      "rows": "36"
+    },
+    "supp_table_s31_failure_taxonomy_denominator_audit": {
+      "csv": "artifacts/manuscript_tables/supp_table_s31_failure_taxonomy_denominator_audit.csv",
+      "rows": "8"
+    },
+    "supp_table_s32_panel_depth_observability_audit": {
+      "csv": "artifacts/manuscript_tables/supp_table_s32_panel_depth_observability_audit.csv",
+      "rows": "3"
+    },
+    "supp_table_s33a_threshold_grid_detail": {
+      "csv": "artifacts/manuscript_tables/supp_table_s33a_threshold_grid_detail.csv",
+      "rows": "41"
+    },
+    "supp_table_s33b_stress_family_accounting": {
+      "csv": "artifacts/manuscript_tables/supp_table_s33b_stress_family_accounting.csv",
+      "rows": "10"
+    },
+    "supp_table_s33c_claim_survival_reconciliation": {
+      "csv": "artifacts/manuscript_tables/supp_table_s33c_claim_survival_reconciliation.csv",
+      "rows": "6"
+    },
+    "supp_table_s34_utility_matrix_construction": {
+      "csv": "artifacts/manuscript_tables/supp_table_s34_utility_matrix_construction.csv",
+      "rows": "39"
+    },
+    "supp_table_s35_control_taxonomy_sensitivity": {
+      "csv": "artifacts/manuscript_tables/supp_table_s35_control_taxonomy_sensitivity.csv",
+      "rows": "60"
+    },
+    "supp_table_s36_power_mde_split_counts": {
+      "csv": "artifacts/manuscript_tables/supp_table_s36_power_mde_split_counts.csv",
+      "rows": "18"
+    },
+    "supp_table_s37_method_scope_lr_coverage": {
+      "csv": "artifacts/manuscript_tables/supp_table_s37_method_scope_lr_coverage.csv",
+      "rows": "11"
+    },
+    "supp_table_s38_threshold_gate_policy": {
+      "csv": "artifacts/manuscript_tables/supp_table_s38_threshold_gate_policy.csv",
+      "rows": "11"
+    },
+    "supp_table_s39_positive_control_scope_k_audit": {
+      "csv": "artifacts/manuscript_tables/supp_table_s39_positive_control_scope_k_audit.csv",
+      "rows": "9"
+    }
+  },
+  "validations": {
+    "all_claim_sources_exist": true,
+    "missing_claim_sources": [],
+    "contextgate_gate_passed": true,
+    "contextgate_no_harm_gate_passed": true,
+    "benchmark_matrix_gate_passed": true,
+    "benchmark_failed_jobs": 0,
+    "robustness_gate_passed": true,
+    "failed_stress_rows_without_downgrade": 0,
+    "strong_biological_context_claim_downgraded": true,
+    "generated_table_count": 47,
+    "expanded_quantitative_tables_present": true,
+    "expanded_quantitative_table_count": 8,
+    "expanded_quantitative_tables_nonempty": true,
+    "calibration_tables_present": true,
+    "calibration_table_count": 3,
+    "calibration_tables_nonempty": true,
+    "leakage_downgrade_residual_tables_present": true,
+    "leakage_downgrade_residual_table_count": 3,
+    "leakage_downgrade_residual_tables_nonempty": true,
+    "stratified_fcr_tables_present": true,
+    "stratified_fcr_table_count": 1,
+    "stratified_fcr_tables_nonempty": true,
+    "gate_decomposition_tables_present": true,
+    "gate_decomposition_table_count": 2,
+    "gate_decomposition_tables_nonempty": true,
+    "threshold_operating_tables_present": true,
+    "threshold_operating_table_count": 2,
+    "threshold_operating_tables_nonempty": true,
+    "metric_definition_tables_present": true,
+    "metric_definition_table_count": 1,
+    "metric_definition_tables_nonempty": true,
+    "utility_matrix_tables_present": true,
+    "utility_matrix_table_count": 1,
+    "utility_matrix_tables_nonempty": true,
+    "dataset_scope_tables_present": true,
+    "dataset_scope_table_count": 1,
+    "dataset_scope_tables_nonempty": true,
+    "method_scope_tables_present": true,
+    "method_scope_table_count": 1,
+    "method_scope_tables_nonempty": true,
+    "disaggregation_tables_present": true,
+    "disaggregation_table_count": 4,
+    "disaggregation_tables_nonempty": true,
+    "stress_accounting_tables_present": true,
+    "stress_accounting_table_count": 3,
+    "stress_accounting_tables_nonempty": true,
+    "control_taxonomy_tables_present": true,
+    "control_taxonomy_table_count": 1,
+    "control_taxonomy_tables_nonempty": true,
+    "power_mde_tables_present": true,
+    "power_mde_table_count": 1,
+    "power_mde_tables_nonempty": true,
+    "method_scope_lr_tables_present": true,
+    "method_scope_lr_table_count": 1,
+    "method_scope_lr_tables_nonempty": true,
+    "threshold_gate_policy_tables_present": true,
+    "threshold_gate_policy_table_count": 1,
+    "threshold_gate_policy_tables_nonempty": true,
+    "positive_control_scope_tables_present": true,
+    "positive_control_scope_table_count": 1,
+    "positive_control_scope_tables_nonempty": true,
+    "passed": true
+  }
+}

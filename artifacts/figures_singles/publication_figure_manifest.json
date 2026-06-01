@@ -1,0 +1,46 @@
+{
+  "contextgate_route_decisions": {
+    "pdf": "artifacts/figures_singles/contextgate_route_decisions.pdf",
+    "png": "artifacts/figures_singles/contextgate_route_decisions.png"
+  },
+  "dataset_task_failure_heatmap": {
+    "pdf": "artifacts/figures_singles/dataset_task_failure_heatmap.pdf",
+    "png": "artifacts/figures_singles/dataset_task_failure_heatmap.png"
+  },
+  "failure_class_distribution": {
+    "pdf": "artifacts/figures_singles/failure_class_distribution.pdf",
+    "png": "artifacts/figures_singles/failure_class_distribution.png"
+  },
+  "full_benchmark_metric_profile": {
+    "pdf": "artifacts/figures_singles/full_benchmark_metric_profile.pdf",
+    "png": "artifacts/figures_singles/full_benchmark_metric_profile.png"
+  },
+  "method_oracle_regret": {
+    "pdf": "artifacts/figures_singles/method_oracle_regret.pdf",
+    "png": "artifacts/figures_singles/method_oracle_regret.png"
+  },
+  "method_utility_ranking": {
+    "pdf": "artifacts/figures_singles/method_utility_ranking.pdf",
+    "png": "artifacts/figures_singles/method_utility_ranking.png"
+  },
+  "null_control_false_context_heatmap": {
+    "pdf": "artifacts/figures_singles/null_control_false_context_heatmap.pdf",
+    "png": "artifacts/figures_singles/null_control_false_context_heatmap.png"
+  },
+  "pipeline_architecture": {
+    "pdf": "artifacts/figures_singles/pipeline_architecture.pdf",
+    "png": "artifacts/figures_singles/pipeline_architecture.png"
+  },
+  "positive_control_recovery": {
+    "pdf": "artifacts/figures_singles/positive_control_recovery.pdf",
+    "png": "artifacts/figures_singles/positive_control_recovery.png"
+  },
+  "scale_contract_coverage": {
+    "pdf": "artifacts/figures_singles/scale_contract_coverage.pdf",
+    "png": "artifacts/figures_singles/scale_contract_coverage.png"
+  },
+  "stress_family_outcomes": {
+    "pdf": "artifacts/figures_singles/stress_family_outcomes.pdf",
+    "png": "artifacts/figures_singles/stress_family_outcomes.png"
+  }
+}
