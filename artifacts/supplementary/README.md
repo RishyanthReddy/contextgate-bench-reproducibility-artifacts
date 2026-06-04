@@ -16,18 +16,18 @@ This directory contains supplementary files for the ContextGate-Bench submission
 ## Supplementary Note/File Map
 
 Use the manuscript labels below when cross-checking supplementary material.
-Narrative notes and parameter cards are submitted separately with the blinded
-manuscript package. This anonymous validation archive contains the quantitative
+Narrative notes and parameter cards are submitted separately with the
+manuscript package. This peer-review validation archive contains the quantitative
 workbooks and derived evidence tables needed to audit the reported claims.
 
-| Manuscript label | Availability in this anonymous archive |
+| Manuscript label | Availability in this review archive |
 |---|---|
-| Supplementary Note 1: External Review Gap Analysis | Submitted separately with the blinded manuscript package |
-| Supplementary File 1: Methodological Parameter Cards | Submitted separately with the blinded manuscript package |
-| Supplementary Note 2: Formal ContextGate Route Contract | Submitted separately with the blinded manuscript package |
-| Supplementary Note 3: Threshold Calibration and Detectability Audit | Submitted separately with the blinded manuscript package |
-| Supplementary Note 4: Leakage, Downgrade, and Residualization Audit | Submitted separately with the blinded manuscript package |
-| Supplementary Note 5: State-of-the-Art Method Feasibility Ledger | Submitted separately with the blinded manuscript package |
-| Supplementary Note 6: Literature Concordance and Claim Boundary Audit | Submitted separately with the blinded manuscript package |
-| Supplementary Note 7: Re-evaluation Decision Log | Submitted separately with the blinded manuscript package |
+| Supplementary Note 1: External Review Gap Analysis | Submitted separately with the manuscript package |
+| Supplementary File 1: Methodological Parameter Cards | Submitted separately with the manuscript package |
+| Supplementary Note 2: Formal ContextGate Route Contract | Submitted separately with the manuscript package |
+| Supplementary Note 3: Threshold Calibration and Detectability Audit | Submitted separately with the manuscript package |
+| Supplementary Note 4: Leakage, Downgrade, and Residualization Audit | Submitted separately with the manuscript package |
+| Supplementary Note 5: State-of-the-Art Method Feasibility Ledger | Submitted separately with the manuscript package |
+| Supplementary Note 6: Literature Concordance and Claim Boundary Audit | Submitted separately with the manuscript package |
+| Supplementary Note 7: Re-evaluation Decision Log | Submitted separately with the manuscript package |
 | Supplementary File 2: Supplementary Tables S1-S39 | `artifacts/supplementary/Supplementary_Tables_S1_to_S39.xlsx` |

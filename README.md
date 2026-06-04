@@ -1,9 +1,9 @@
-# ContextGate-Bench Anonymous Review Artifacts
+# ContextGate-Bench Review Artifacts
 
 This repository branch is a trimmed reviewer-access package for the
 ContextGate-Bench manuscript. It contains derived benchmark artifacts,
 supplementary tables, final figure exports, and small rebuild scripts needed to
-check the manuscript's data/code availability claims during anonymous review.
+check the manuscript's data/code availability claims during peer review.
 
 This branch intentionally excludes the submitted manuscript source, compiled
 manuscript PDF, author metadata, internal project-management records,
@@ -54,4 +54,4 @@ retained in the rejected registry and are not used for manuscript claims.
   registered controls; they do not prove real communication biology in every
   dataset.
 
-No archival DOI is claimed for this anonymous-review snapshot.
+No archival DOI is claimed for this peer-review snapshot.
